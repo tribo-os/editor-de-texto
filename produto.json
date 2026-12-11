@@ -1,0 +1,7 @@
+{
+  "nome": "Editor de Texto",
+  "versao": "0.1.0",
+  "categoria": "Produtividade",
+  "descricao": "Crie, edite e reabra documentos de texto no Workspace.",
+  "licenca": "BSD-2-Clause"
+}

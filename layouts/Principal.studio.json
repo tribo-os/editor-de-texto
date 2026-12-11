@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "6d3a65a9-69f4-4e23-aeac-cab56b375d4b",
+      "name": "arquivo",
+      "tag": "select",
+      "title": "Documentos",
+      "source": "recent",
+      "wide": {
+        "x": 1,
+        "y": 1,
+        "w": 4
+      },
+      "small": {
+        "x": 1,
+        "y": 1,
+        "w": 4
+      }
+    },
+    {
+      "id": "7ec774cd-2910-4707-8405-718720379cf2",
+      "name": "nome",
+      "tag": "input",
+      "title": "Nome",
+      "source": "recent",
+      "wide": {
+        "x": 5,
+        "y": 1,
+        "w": 4
+      },
+      "small": {
+        "x": 1,
+        "y": 2,
+        "w": 4
+      }
+    },
+    {
+      "id": "4128714f-7fbb-47a9-bfa1-5332b579fc20",
+      "name": "novo",
+      "tag": "button",
+      "title": "Novo",
+      "source": "recent",
+      "wide": {
+        "x": 9,
+        "y": 1,
+        "w": 2
+      },
+      "small": {
+        "x": 1,
+        "y": 3,
+        "w": 4
+      }
+    },
+    {
+      "id": "dd02922f-1304-447e-8e7a-c7a19d7f04e2",
+      "name": "salvar",
+      "tag": "button",
+      "title": "Salvar",
+      "source": "recent",
+      "wide": {
+        "x": 11,
+        "y": 1,
+        "w": 2
+      },
+      "small": {
+        "x": 1,
+        "y": 4,
+        "w": 4
+      }
+    },
+    {
+      "id": "2a323c2e-8320-44eb-acb1-19198f949265",
+      "name": "texto",
+      "tag": "textarea",
+      "title": "Escreva seu texto",
+      "source": "recent",
+      "wide": {
+        "x": 1,
+        "y": 2,
+        "w": 12
+      },
+      "small": {
+        "x": 1,
+        "y": 5,
+        "w": 4
+      }
+    },
+    {
+      "id": "19db795b-41ab-4157-8e1b-7c58b910c12c",
+      "name": "estado",
+      "tag": "label",
+      "title": "Pronto",
+      "source": "recent",
+      "wide": {
+        "x": 1,
+        "y": 3,
+        "w": 12
+      },
+      "small": {
+        "x": 1,
+        "y": 6,
+        "w": 4
+      }
+    }
+  ],
+  "sourceLayout": "Principal.studio.json"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "uuid": "877cc0fd-fc5d-4d38-8c3e-41a5c4103e09",
+  "id": "tribo-os--877cc0fdfc5d4d388c3e41a5c4103e09",
+  "nome": "Editor de Texto",
+  "versao": "0.1.0",
+  "categoria": "Produtividade",
+  "descricao": "Crie, edite e reabra documentos de texto no Workspace.",
+  "licenca": "BSD-2-Clause",
+  "entrada": "index.html",
+  "modulo": null,
+  "servicos": [
+    "text.editor"
+  ],
+  "dependencias": [
+    "workspace.files"
+  ],
+  "permissoes": [
+    "documents.write"
+  ],
+  "tipo": "web"
+}
