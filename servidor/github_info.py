@@ -3,7 +3,7 @@ import json
 import sys
 from pathlib import Path
 
-from fastapi import APIRouter, HTTPException
+from fastapi import HTTPException
 
 module_dir = Path(__file__).parent
 for filename, expected in json.loads((module_dir / 'wheels.lock.json').read_text()).items():
@@ -16,9 +16,6 @@ from github import Github, GithubException
 from importlib.metadata import version
 from requests.exceptions import RequestException
 
-router = APIRouter()
-
-@router.get('/github/versao')
 def consultar_versao():
     try:
         with Github(timeout=4, retry=0) as client:

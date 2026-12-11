@@ -6,6 +6,7 @@ from pathlib import Path
 from .database import engine
 from .models import Base
 from .routes import router
+from .registros import router as registros
 
 
 @asynccontextmanager
@@ -16,6 +17,7 @@ async def lifespan(app):
 
 app = FastAPI(lifespan=lifespan)
 app.include_router(router)
+app.include_router(registros)
 public = Path(__file__).resolve().parents[1]
 
 
