@@ -102,7 +102,29 @@
         "y": 6,
         "w": 4
       }
+    },
+    {
+      "tag": "button",
+      "title": "Consultar GitHub",
+      "source": "albums",
+      "id": "024469f8-85a0-4fc5-bb5f-6d4b0b68cd28",
+      "wide": {
+        "x": 1,
+        "y": 4,
+        "w": 2
+      },
+      "small": {
+        "x": 1,
+        "y": 7,
+        "w": 2
+      },
+      "name": "consultarGithub"
     }
   ],
+  "galleryDefaults": {
+    "audio": true,
+    "fullscreen": true,
+    "authorization": false
+  },
   "sourceLayout": "Principal.studio.json"
 }

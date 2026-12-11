@@ -42,6 +42,14 @@ export function iniciar(c) {
     await listar();status('Salvo em Documentos · '+name);
   });
   document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='s'){e.preventDefault();c.salvar.click()}});
+  c.consultarGithub.onclick=run(async()=>{
+    status('Consultando o GitHub…');
+    const base=location.protocol==='https:' ? location.origin : 'http://127.0.0.1:8000';
+    const response=await fetch(base+'/api/apps/service-text.editor/github/versao',{cache:'no-store',credentials:'include'});
+    if(!response.ok)throw Error('Consulta ao GitHub indisponível ('+response.status+').');
+    const result=await response.json();
+    status(result.repository+' · '+result.version+' · '+result.commit.slice(0,7)+' · PyGithub '+result.client);
+  });
   // <novos eventos>
   c.estado.setAttribute('role','status');run(listar)();
 }

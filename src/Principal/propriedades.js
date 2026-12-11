@@ -8,6 +8,7 @@ export class Componentes {
     this.carregar_salvar(raiz, ausentes);
     this.carregar_texto(raiz, ausentes);
     this.carregar_estado(raiz, ausentes);
+    this.carregar_consultarGithub(raiz, ausentes);
   }
 
   carregar_arquivo(raiz, ausentes) {
@@ -53,6 +54,12 @@ export class Componentes {
     const elemento = raiz.getElementById("estado");
     this["estado"] = elemento;
     if (!elemento) ausentes.push("estado");
+  }
+
+  carregar_consultarGithub(raiz, ausentes) {
+    const elemento = raiz.getElementById("consultarGithub");
+    this["consultarGithub"] = elemento;
+    if (!elemento) ausentes.push("consultarGithub");
   }
 
 
